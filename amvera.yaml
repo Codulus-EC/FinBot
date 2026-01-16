@@ -1,0 +1,6 @@
+meta:
+  toolchain: docker
+  dockerfile: Dockerfile
+
+run:
+  cmd: ["python", "bot.py"]
